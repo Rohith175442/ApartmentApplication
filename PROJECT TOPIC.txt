@@ -1,0 +1,16 @@
+TOPIC : Apartment Society Maintenance & Complaint System
+
+Tables (7):
+FlatOwner(OwnerID, FlatNo, Name, Phone, JoinDate)
+MaintenanceBill(BillID, FlatNo, Month, Amount, DueDate, Status)
+Payment(PaymentID, BillID, Date, Mode, Amount)
+Complaint(ComplaintID, FlatNo, Category, Description, Date, Status)
+Vendor(VendorID, Name, ServiceType, Contact)
+WorkOrder(WorkOrderID, ComplaintID, VendorID, AssignedDate, CompletionDate)
+Notice(NoticeID, Title, Content, Date)
+
+Key features:
+Generate monthly maintenance bills per flat
+Owners raise complaints (plumbing, lift, security)
+Assign complaints to vendors via work orders
+Track pending payments and unpaid bills
